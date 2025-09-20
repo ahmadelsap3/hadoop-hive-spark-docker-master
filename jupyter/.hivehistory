@@ -1,0 +1,29 @@
+create table students (id int, name string) row delimited fields terminated by ',' stored as textfile;
+create table students (id int, name string) row format delimited fields terminated by ',' stored as textfile;
+describe formatted students 
+describe format 
+describe formatted students;
+select * from students;
+load data inpath '/a7laklam.txt' into table students;
+load data inpath '/a7lakalam' into table students;
+load data inpath '/a7laklam' into table students;
+select * from students;
+load data inpath '/a7laklam' into table students;
+select * from students;
+load data inpath '/a7laklam' into table students;
+select * from students;
+load data inpath '/a7laklam' into table students;
+load data inpath '/a7laklam.txt' into table students;
+select * from students;
+load data inpath '/a7laklam.txt' into table students;
+select * from students;
+hive> create external table studentsexternal (id int, name string) row format delimited fields terminated by ',' stored as textfile location '/stfol
+create external table studentsexternal (id int, name string) row format delimited fields terminated by ',' stored as textfile location '/stfolder';
+select * from studentsexternal
+a
+studentsexternal
+select * from studentsexternal;
+create external table studentsexternal (id int, name string) row format delimited fields terminated by ',' stored as textfile location '/';
+create external table studentsexternal (id int, name string) row format delimited fields terminated by ',' stored as textfile location '/stfolder';
+create external table studentsexternal2 (id int, name string) row format delimited fields terminated by ',' stored as textfile location '/stfolder';
+select * from studentsexternal2;

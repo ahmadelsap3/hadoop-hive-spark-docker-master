@@ -1,0 +1,10 @@
+hive 
+ls 
+cd
+ls
+ls
+pwd
+hive\
+hive
+hive
+hive
